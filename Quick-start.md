@@ -10,7 +10,7 @@ https://github.com/systemdesigndao/ton-design-system/tree/master/registry#regist
 
 Explore ‘patterns-react’:
 
-https://github.com/systemdesigndao/ton-design-system/tree/master/registry/patterns-react
+https://github.com/systemdesigndao/ton-design-system/tree/master/registry/patterns-react#raw-pattern-react
 
 Explore ‘patterns-vanjs’:
 
