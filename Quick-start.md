@@ -14,7 +14,7 @@ https://github.com/systemdesigndao/ton-design-system/tree/master/registry/patter
 
 Explore ‘patterns-vanjs’:
 
-https://github.com/systemdesigndao/ton-design-system/tree/master/registry/patterns-vanjs
+https://github.com/systemdesigndao/ton-design-system/tree/master/registry/patterns-vanjs#raw-pattern-vanjs
 
 Explore ‘raw framework’:
 
