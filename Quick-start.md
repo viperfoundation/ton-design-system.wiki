@@ -1,3 +1,7 @@
+## Use CLI
+
+Don't Trust, Verify
+
 ### Copy patterns
 
 1. Init cli
