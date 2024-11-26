@@ -40,6 +40,14 @@ https://github.com/systemdesigndao/ton-design-system/tree/master/registry#regist
 
 # Other
 
-TDS Discussions:
+### Dotlottie
+
+https://github.com/systemdesigndao/ton-design-system/wiki/dotlottie
+
+### Yanot Charts
+
+https://github.com/systemdesigndao/ton-design-system/wiki/yanot-charts
+
+### TDS Discussions
 
 https://github.com/systemdesigndao/ton-design-system/discussions
