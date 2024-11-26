@@ -9,9 +9,9 @@ Repository: https://github.com/systemdesigndao/yanot-chart-library-typescript
 ```sh
 pnpm run build
 
-dist/index.html         0.44 KiB
-dist/assets/index.css   3.07 KiB / gzip: 1.08 KiB
-dist/assets/index.js    35.33 KiB / gzip: 13.42 KiB
+dist/index.html         0.45 kB │ gzip:  0.30 kB
+dist/assets/index.css   3.14 kB │ gzip:  1.10 kB
+dist/assets/index.js   39.03 kB │ gzip: 13.87 kB
 ```
 
 You also have the option to create a project using Rsbuild.
