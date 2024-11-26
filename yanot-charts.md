@@ -82,9 +82,9 @@ const App = () => {
 			chartsContainer.firstChild &&
 				chartsContainer.removeChild(chartsContainer.firstChild);
 			data.forEach((slot, i) => {
-				const chartContainer = div({ class: "tchart" });
+				const chartContainer = div();
 				const chartTitle = h1(`Chart #${i}`);
-				chartsContainer.appendChild(div(chartTitle, chartContainer));
+				chartsContainer.appendChild(div({ class: 'tchart' }, chartTitle, chartContainer));
 
 				const chart = TChart(chartContainer);
 				chart.setColors(lightTheme.val ? LIGHT_COLORS : DARK_COLORS);
