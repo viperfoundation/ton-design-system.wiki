@@ -142,3 +142,7 @@ pnpm run build
   dist/static/css/index.css    8.7 kB     2.5 kB
   dist/static/js/index.js      40.9 kB    14.5 kB
 ```
+
+## Result
+
+<img width="1340" alt="image" src="https://github.com/user-attachments/assets/43c3c456-3fab-47bf-9d85-7254698b7e2c">
