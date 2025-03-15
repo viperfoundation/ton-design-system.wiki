@@ -2,9 +2,9 @@
 
 Don't Trust, Verify
 
-## Copy patterns
+## Copy Patterns
 
-1. Init cli
+1. Init CLI
 
 ```sh
 npx @designervoid/ton-design-system@5.0.2 cli --github
@@ -60,13 +60,13 @@ Change to
 const { tdsTheme } = require("@designervoid/ton-design-system");
 ```
 
-## Copy components
+## Copy Components
 
 ```sh
 npx @designervoid/ton-design-system@5.0.2 cli --github
 ```
 
-## Init tailwind (currently supporting Tailwind V3, will be updated to Tailwind V4)
+## Init Tailwind (currently supporting Tailwind V3, will be updated to Tailwind V4)
 
 ```sh
 npx @designervoid/ton-design-system@5.0.2 cli --tailwind
