@@ -66,13 +66,7 @@ const { tdsTheme } = require("@designervoid/ton-design-system");
 npx @designervoid/ton-design-system@5.0.2 cli --github
 ```
 
-## Init Tailwind (currently supporting Tailwind V3, will be updated to Tailwind V4)
-
-```sh
-npx @designervoid/ton-design-system@5.0.2 cli --tailwind
-```
-
-## Init TDS (currently supporting Tailwind V3, will be updated to Tailwind V4)
+## Init TDS (using Tailwind V4 under the hood)
 
 ```sh
 npx @designervoid/ton-design-system@5.0.2 cli --tondesignsystem
