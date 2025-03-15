@@ -7,11 +7,11 @@ Don't Trust, Verify
 1. Init CLI
 
 ```sh
-npx @designervoid/ton-design-system@5.0.2 cli --github
+npx @designervoid/ton-design-system@6.0.2 cli --github
 ```
 
 ```sh
-npx @designervoid/ton-design-system@5.0.2 cli --github
+npx @designervoid/ton-design-system@6.0.2 cli --github
 Repository cloned successfully.
 What do you want to copy?
 > project
@@ -45,7 +45,7 @@ cd copied-patterns-vanjs
 5. Install `@designervoid/ton-design-system`
 
 ```sh
-pnpm add @designervoid/ton-design-system@5.0.2
+pnpm add @designervoid/ton-design-system@6.0.2
 ```
 
 6. Edit `tailwind.config.js`
@@ -63,11 +63,11 @@ const { tdsTheme } = require("@designervoid/ton-design-system");
 ## Copy Components
 
 ```sh
-npx @designervoid/ton-design-system@5.0.2 cli --github
+npx @designervoid/ton-design-system@6.0.2 cli --github
 ```
 
 ## Init TDS (using Tailwind V4 under the hood)
 
 ```sh
-npx @designervoid/ton-design-system@5.0.2 cli --tondesignsystem
+npx @designervoid/ton-design-system@6.0.2 cli --tondesignsystem
 ```
