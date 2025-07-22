@@ -40,10 +40,6 @@ https://github.com/systemdesigndao/ton-design-system/wiki/dotlottie
 
 https://github.com/systemdesigndao/ton-design-system/wiki/yanot-charts
 
-### TDS Discussions
-
-https://github.com/systemdesigndao/ton-design-system/discussions
-
 ### TON Connect
 
 https://github.com/systemdesigndao/ton-design-system/wiki/TON-Connect
